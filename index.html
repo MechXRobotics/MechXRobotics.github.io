@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arvind Kaushik | Robotics Hardware Engineer</title>
-    <meta name="description" content="Portfolio of Arvind Kaushik — Robotics Hardware Engineer specializing in mechatronic systems, embedded systems, and CAD-based mechanical design.">
+    <meta name="description" content="Portfolio of Arvind Kaushik — Robotics Hardware Engineer specializing in UAV hardware, embedded systems, and robot learning for legged robots.">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Orbitron:wght@500&display=swap" rel="stylesheet">
@@ -33,8 +33,8 @@
             <div class="hero-text">
                 <h3>Robotics Hardware Engineer</h3>
                 <h1>Arvind Kaushik</h1>
-                <h2 class="typing-text">Mechatronics, Embedded Systems &amp; CAD-Driven Design</h2>
-                <p>M.S. Robotics and Autonomous Systems student at Arizona State University with hands-on experience designing, building, and testing mechatronic systems — from GPS-denied UAV platforms to industrial automation — with a strong focus on delivering value in the real world.</p>
+                <h2 class="typing-text">Robot Learning · Embedded Systems · Hardware Integration</h2>
+                <p>M.S. Robotics and Autonomous Systems student at Arizona State University. I design, integrate, and deploy robotic and automation systems from prototype through physical testing — spanning UAV hardware, embedded computing, and industrial automation — with current research in robot learning and simulation-based policy training for legged robots.</p>
                 <div class="cta-buttons">
                     <a href="#projects" class="btn primary-btn">View Projects</a>
                     <a href="mailto:arvindkaushik2002@gmail.com" class="btn secondary-btn">Email Me</a>
@@ -51,15 +51,16 @@
             <h2 class="section-title">About Me</h2>
             <div class="about-grid">
                 <div class="about-text">
-                    <p>I'm a hardware-centric Robotics Engineer experienced in designing, building, and testing mechatronic systems, with hands-on experience in embedded systems, CAD-based mechanical design, and prototype manufacturing. My work spans GPS-denied UAV integration, swarm robotics proofs of concept, industrial automation, and mechanical systems engineering.</p>
-                    <p>My interests center on Unmanned Aerial Vehicles, Autonomous Vehicles, and Industrial Automation — and I'm currently seeking Robot Hardware Engineering roles where I can bridge mechanical design, embedded systems, and real-world deployment.</p>
+                    <p>I'm a hardware-centric Robotics Engineer experienced in designing, integrating, and deploying robotic and automation systems from prototype through physical testing. My background spans mechatronic systems, embedded computing, and industrial automation, with current research in robot learning, reinforcement learning, and simulation-based policy training for legged robots.</p>
+                    <p>My work spans UAV hardware integration and flight testing, embedded and edge-compute systems, and industrial automation — and I'm focused on bridging mechanical and embedded hardware with learned control for real-world robotic deployment.</p>
 
                     <div class="education-cards">
                         <div class="edu-card">
                             <i class="fas fa-graduation-cap"></i>
                             <h4>Arizona State University</h4>
                             <p>M.S. Robotics and Autonomous Systems (Mechanical &amp; Aerospace)</p>
-                            <span>GPA: 3.67 | Aug 2025 &ndash; Present</span>
+                            <span>GPA: 3.70 | Aug 2025 &ndash; Present</span>
+                            <span>Graduate Grader — Multirobot Systems; Modeling &amp; Control of Robots</span>
                         </div>
                         <div class="edu-card">
                             <i class="fas fa-university"></i>
@@ -110,7 +111,7 @@
                 <div class="skill-category">
                     <h3><i class="fas fa-video"></i> Sensors &amp; Perception</h3>
                     <ul>
-                        <li>Intel RealSense D455 Depth Camera</li>
+                        <li>Intel RealSense D455 / ZED 2i</li>
                         <li>LDS-01 2D Lidar</li>
                         <li>IoT Sensors &amp; Actuators</li>
                         <li>Motion Capture Validation</li>
@@ -135,6 +136,15 @@
                     </ul>
                 </div>
                 <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> Robot Learning &amp; Simulation</h3>
+                    <ul>
+                        <li>Reinforcement Learning</li>
+                        <li>NVIDIA Isaac Sim</li>
+                        <li>MuJoCo</li>
+                        <li>Sim-to-Real Policy Training</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
                     <h3><i class="fas fa-briefcase"></i> Administrative &amp; Managerial</h3>
                     <ul>
                         <li>Team Building</li>
@@ -153,13 +163,34 @@
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-content">
-                        <h3>Robotics Engineer</h3>
+                        <h3>Researcher — Robot Learning</h3>
+                        <span class="company">LENS Lab | Tempe, AZ | Aug 2026 - Present</span>
+                        <ul>
+                            <li>Conduct research at the intersection of robot learning and legged robotics, focusing on reinforcement learning and policy training in physics-based simulation using NVIDIA Isaac Sim and MuJoCo.</li>
+                            <li>Train and evaluate learned control policies for deployment on edge-computing platforms and physical legged robots, investigating policy robustness, failure modes, and real-world performance.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Embodied AI Intern</h3>
+                        <span class="company">Zapdos Labs | Austin, TX | July 2026 - Aug 2026</span>
+                        <ul>
+                            <li>Engineered and flight-tested an F450-based UAV prototype, owning electromechanical integration from component selection and power architecture through flight-controller integration, custom fabrication, and hardware debugging.</li>
+                            <li>Architected a Raspberry Pi 5-based line-call replay system integrating a global-shutter camera, touchscreen HMI, MQTT messaging, a rolling video buffer, and a dual-display interface for on-demand replay.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Hardware Engineer — Project CUAS</h3>
                         <span class="company">Autonomous Collective Systems Laboratory | Tempe, AZ | Sept 2025 - Present</span>
                         <ul>
-                            <li><strong>Project CUAS:</strong> Integrated a GPS-denied UAV platform by interfacing an ARK Jetson Orin Nano carrier board, ARK flight controller, and power module with a DJI F450 frame, and built two complete systems.</li>
-                            <li>Flashed custom ARK firmware and deployed perception and autonomy software stacks for autonomous target detection and tracking on the Jetson.</li>
-                            <li>Conducted iterative indoor flight tests and used motion-capture camera feedback to validate system integration and flight behavior.</li>
-                            <li><strong>Project Shadebots:</strong> Designed and developed a swarm of autonomous shadebots as a proof of concept for a heat mitigation system, interfacing an Intel RealSense D455 depth camera and deploying a computer vision algorithm to measure the area of cast shade.</li>
+                            <li>Built and flight-tested F450 quadcopters and an F550 hexacopter for defense-focused research, performing end-to-end mechanical assembly, electrical system integration, and flight-controller integration.</li>
+                            <li>Designed and fabricated custom mounts for Intel RealSense D455, ZED 2i, and Skyroid C13 camera systems, integrating sensor payloads with Jetson-based onboard compute through hardware and communication interfaces.</li>
+                            <li>Validated UAV and payload integration through iterative flight testing, diagnosing and troubleshooting electrical, mechanical, and hardware/software interface failures.</li>
                         </ul>
                     </div>
                 </div>
@@ -169,8 +200,9 @@
                         <h3>Project Engineer</h3>
                         <span class="company">ITECA Instruments Pvt. Ltd | Chennai, India | Sept 2023 - Aug 2025</span>
                         <ul>
-                            <li>Developed and commissioned Automatic Laboratories for remote sampling and transportation of various samples, improving efficiency in quality control.</li>
-                            <li>Designed, erected, and commissioned mechanical kiln seals, preventing tonnes of coal wastage by arresting false air.</li>
+                            <li>Developed and commissioned automated sampling and central laboratory systems for cement plants — automating sample collection from hazardous, inaccessible process areas through preparation and XRF analysis — improving quality-control operational efficiency by approximately 85%.</li>
+                            <li>Designed, erected, and commissioned mechanical seals for rotary cement kilns to minimize false-air ingress, significantly reducing coal consumption and improving kiln energy efficiency.</li>
+                            <li>Interpreted electrical schematics and panel wiring drawings to trace I/O and troubleshoot industrial automation systems during on-site commissioning for major manufacturers including UltraTech Cement and Adani Group.</li>
                         </ul>
                     </div>
                 </div>
@@ -196,14 +228,27 @@
             <div class="projects-grid featured-projects">
                 <article class="project-card featured">
                     <div class="project-info">
-                        <h3>Project CUAS — GPS-Denied UAV Platform</h3>
+                        <h3>Project CUAS — Defense UAV Platforms</h3>
                         <div class="project-tags">
+                            <span class="project-tag">F450 / F550</span>
                             <span class="project-tag">Jetson Orin Nano</span>
-                            <span class="project-tag">ARK Flight Controller</span>
-                            <span class="project-tag">DJI F450</span>
-                            <span class="project-tag">Mocap Validation</span>
+                            <span class="project-tag">RealSense D455 / ZED 2i</span>
+                            <span class="project-tag">Flight Testing</span>
                         </div>
-                        <p>Integrated and built two complete GPS-denied UAV systems by interfacing an ARK Jetson Orin Nano carrier board, flight controller, and power module with a DJI F450 frame. Flashed custom firmware, deployed perception/autonomy stacks for target detection and tracking, and validated flight behavior with motion-capture feedback.</p>
+                        <p>Built and flight-tested F450 quadcopters and an F550 hexacopter for defense-focused research — end-to-end mechanical assembly, electrical integration, and flight-controller integration. Designed custom mounts for RealSense D455, ZED 2i, and Skyroid C13 camera systems, integrating payloads with Jetson-based onboard compute and validating through iterative flight testing.</p>
+                    </div>
+                </article>
+
+                <article class="project-card featured">
+                    <div class="project-info">
+                        <h3>Line-Call Replay System</h3>
+                        <div class="project-tags">
+                            <span class="project-tag">Raspberry Pi 5</span>
+                            <span class="project-tag">Global-Shutter Camera</span>
+                            <span class="project-tag">MQTT</span>
+                            <span class="project-tag">Embedded HMI</span>
+                        </div>
+                        <p>Architected a Raspberry Pi 5-based line-call replay system integrating a global-shutter camera, touchscreen HMI, MQTT messaging, a rolling video buffer, and a dual-display interface for on-demand instant replay. Built during an Embodied AI internship at Zapdos Labs.</p>
                     </div>
                 </article>
 
@@ -266,7 +311,7 @@
 
                 <article class="project-card">
                     <div class="project-info">
-                        <h3>EEE591_MCSA_FPGA_Predictive_Maintenance</h3>
+                        <h3 style="white-space:nowrap;">EEE591_MCSA_FPGA_Predictive_Maintenance</h3>
                         <div class="project-tags">
                             <span class="project-tag">FPGA</span>
                             <span class="project-tag">Verilog</span>
@@ -321,8 +366,8 @@
                     <img src="assets/field-cuas.jpg" alt="Arvind Kaushik holding the custom-built GPS-denied UAV quadcopter for Project CUAS">
                     <div class="fieldlog-info">
                         <span class="fieldlog-tag">ASU ACSL Lab &mdash; Tempe, AZ</span>
-                        <h3>Project CUAS &mdash; Two Complete UAV Builds</h3>
-                        <p>Integrated a GPS-denied platform by interfacing an ARK Jetson Orin Nano carrier board, flight controller, and power module with a DJI F450 frame. Flashed custom firmware, deployed detection and tracking on-board, and validated flight behavior with motion-capture feedback.</p>
+                        <h3>Project CUAS &mdash; Quadcopter &amp; Hexacopter Builds</h3>
+                        <p>Built and flight-tested F450 quadcopters and an F550 hexacopter for defense-focused research — full mechanical assembly, electrical integration, and custom camera mounts (RealSense D455, ZED 2i, Skyroid C13) tied into Jetson-based onboard compute.</p>
                     </div>
                 </article>
 
